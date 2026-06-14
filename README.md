@@ -1,6 +1,6 @@
 # Online Shoppers Intention - End-to-End ML Projesi
 
-**GitHub Repo Linki:** 
+**GitHub Repo Linki: https://github.com/Irmaksuvari/SaleScope ** 
 
 Bu proje, e-ticaret ziyaretcilerinin bir oturum sonunda satin alma yapip yapmayacagini tahmin eden uctan uca bir makine ogrenmesi calismasidir. Proje; veri analizi (EDA), veri hazirlama, model egitimi, recall odakli optimizasyon ve Streamlit ile deployment katmanlarini birlikte icerir.
 
